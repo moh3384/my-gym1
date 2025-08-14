@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>ملخص العملية</title>
+  <style>
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .summary-box {
+      background: #fff;
+      max-width: 400px;
+      margin: auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .plan-details {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .coach-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #ffcc00;
+    }
+
+    .price-section .row, .price-section .total {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+    }
+
+    .total {
+      font-weight: bold;
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 6px;
+      margin: 10px 0;
+    }
+
+    .coupon {
+      margin: 20px 0;
+    }
+
+    .coupon input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-top: 5px;
+    }
+
+    .payment-methods label {
+      font-weight: bold;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .method {
+      background: #fafafa;
+      padding: 10px;
+      border-radius: 6px;
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .method img {
+      width: 40px;
+      height: auto;
+    }
+
+    .pay-btn {
+      width: 100%;
+      background: #ffcc00;
+      border: none;
+      padding: 15px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .cancel-btn {
+      width: 100%;
+      background: transparent;
+      border: 1px solid #ccc;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="summary-box">
+    <h2>🧾 ملخص العملية</h2>
+
+    <div class="plan-details">
+      <img src="img2.jpeg" alt="المدرب" class="coach-img">
+      <div>
+        <h3>MOHANND SALAWI</h3>
+        <p>💪 كل المميزات + خصم 20% أولوية دعم - 🕐1 سنه</p>
+      </div>
+    </div>
+
+    <div class="price-section">
+      <div class="row"><span>المبلغ شامل الضريبه</span><span>899 ريال</span></div>
+     
+    </div>
+
+    <div class="coupon">
+      <label>هل لديك كوبون خصم؟</label>
+      <input type="text" placeholder="ادخل رقم الكوبون">
+    </div>
+
+    <div class="payment-methods">
+      <label>ادفع من خلال</label>
+
+      <div class="method">
+        <input type="radio" name="payment" checked>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" title="Visa">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Mastercard-logo.png" title="Mastercard">
+        <img src="https://developer.apple.com/news/images/og/apple-pay-og-twitter.jpg" title="Apple Pay" style="width: 50px;">
+      </div>
+
+      <div class="method">
+        <input type="radio" name="payment">
+        <img src="https://tamara.co/images/logo-tamara.svg" alt="Tamara" style="width: 70px;">
+        <img src="https://developer.apple.com/news/images/og/apple-pay-og-twitter.jpg" style="width: 50px;">
+        <p>قسمها على دفعات بدون رسوم</p>
+      </div>
+
+      <div class="method">
+        <input type="radio" name="payment">
+        <img src="https://pbs.twimg.com/profile_images/1600463369064310786/djq30Efa_400x400.jpg" alt="Mispay" style="width: 60px;">
+        <img src="https://developer.apple.com/news/images/og/apple-pay-og-twitter.jpg" style="width: 50px;">
+      </div>
+    </div>
+
+    <a href="payment.html" > <button class="pay-btn">🔒 ادفع الآن</button></a>
+    <button class="cancel-btn">إلغاء</button>
+
+  </div>
+
+</body>
+</html>

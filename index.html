@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الصفحة الرئيسية - تدريب حديد أونلاين</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+      background-color: #121212;
+      color: #fff;
+    }
+
+    header {
+      background-color: #1e1e1e;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 30px;
+      color: #ffcc00;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?fit=crop&w=1200') no-repeat center center/cover;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      background-color: rgba(0, 0, 0, 0.6);
+      display: inline-block;
+      padding: 15px 30px;
+      border-radius: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-top: 15px;
+      color: #ddd;
+    }
+
+    .hero button {
+      margin-top: 30px;
+      padding: 15px 40px;
+      font-size: 18px;
+      background-color: #ffcc00;
+      border: none;
+      color: #000;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .subscriptions {
+      background-color: #1f1f1f;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .subscriptions h2 {
+      font-size: 32px;
+      color: #ffcc00;
+      margin-bottom: 30px;
+    }
+
+    .plans {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .plan {
+      background-color: #2a2a2a;
+      padding: 30px;
+      width: 280px;
+      border-radius: 10px;
+      border: 1px solid #444;
+    }
+
+    .plan h3 {
+      margin-top: 0;
+      color: #fff;
+    }
+
+    .plan p {
+      color: #ccc;
+      margin: 15px 0;
+    }
+
+    .plan .price {
+      font-size: 24px;
+      color: #ffcc00;
+      font-weight: bold;
+    }
+
+    .plan button {
+      margin-top: 20px;
+      padding: 10px 25px;
+      background-color: #ffcc00;
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      .plans {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">💪 تدريبك الحديدي</div>
+</header>
+
+<section class="hero">
+  <h1>ابدأ رحلتك في اللياقة الآن</h1>
+  <p>تمارين مخصصة، متابعة مستمرة، وخطط احترافية من مدربك الشخصي</p>
+  <a href="page3.html"><button>ابدأ الآن</button></a>
+</section>
+
+<section class="subscriptions">
+  <h2>عروض الاشتراك</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>الخطة الشهرية</h3>
+      <p>تمارين مخصصة</p>
+      <p>متابعة أسبوعية</p>
+      <div class="price">99 ريال/شهر</div>
+      <a href="page2.html"><button>اشترك الآن</button></a>
+    </div>
+    <div class="plan">
+      <h3>الخطة الثلاثية</h3>
+      <p>تمارين + نظام غذائي</p>
+      <p>محادثة مباشرة</p>
+      <div class="price">249 ريال/3 شهور</div>
+     <a href="page4.html"><button>اشترك الآن</button></a>
+    </div>
+    <div class="plan">
+      <h3>الخطة السنوية</h3>
+      <p>كل المميزات + خصم 20%</p>
+      <p>أولوية دعم</p>
+      <div class="price">899 ريال/سنة</div>
+      <a href="page5.html"><button>اشترك الآن</button></a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
